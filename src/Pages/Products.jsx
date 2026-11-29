@@ -1,6 +1,7 @@
 import productsImg from "../../img/products-img.jpg";
 import { useState, useEffect } from 'react'
 import AppNavbar from "./AppNavbar";
+import { Link } from 'react-router';
 
 
 function Products() {
@@ -22,18 +23,20 @@ function Products() {
       <h1>Our Products</h1>
       <p>This page showcases the products we offer.</p>
     </div>
+    
     <div className="productsList">
   {products.map(product => (
-   <div className="productCard" key={product.id}>
-       <img className="productImg" src={product.image} alt={product.title} />
-      <h2>{product.title}</h2>
-      <p>{product.price} €</p>
-   
-    </div>
-  ))}
-</div>
-    </div>
-  )
+     <Link to={`/products/${product.id}`} key={product.id}>
+       <div className="productCard">
+         <img className="productImg" src={product.image} alt={product.title} />
+         <h2>{product.title}</h2>
+         <p>{product.price} €</p>
+       </div>
+     </Link>
+   ))}
+ </div>
+  </div>
+   )
 }
 
 export default Products
