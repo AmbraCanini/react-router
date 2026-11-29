@@ -38,6 +38,10 @@ header a:hover {
   color: rgb(255, 239, 176);
 }
 
+.active {
+  color: rgb(255, 239, 176);
+}
+
 .content {
   display: flex;
   flex-direction: column;

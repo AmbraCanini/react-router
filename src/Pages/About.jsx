@@ -1,9 +1,11 @@
 import aboutImg from "../../img/about-img.jpg";
+import AppNavbar from "./AppNavbar";
+
 
 function About() {
   return (
     <div>
-      <AppNavbar />
+      <AppNavbar/>
       <img className="headerImg" src={aboutImg} alt="About Image" />
     <div className="content">
       <h1>About Us</h1>
