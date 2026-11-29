@@ -1,3 +1,5 @@
+import headerImg from "../../img/header-img.jpg";
+
 function HomePage() {
   return (
     <div>
@@ -6,10 +8,11 @@ function HomePage() {
         <a href="/about">About</a>
         <a href="/products">Products</a>
       </header>
-    <div className="content">
-      <h1>Pagina Home Page</h1>
-      <p>This is the main landing page of our application.</p>
-     </div>
+      <img className="headerImg" src={headerImg} alt="Header Image" />
+      <div className="content">
+        <h1>Pagina Home Page</h1>
+        <p>This is the main landing page of my application.</p>
+      </div>
     </div>
   )
 }
