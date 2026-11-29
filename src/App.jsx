@@ -1,8 +1,8 @@
 import { useState } from 'react'
-import { BrowserRouter } from "react-router";
-import homePage from './pages/HomePage'
-import about from './pages/About'
-import prodocts from './pages/Products'
+import { BrowserRouter, Routes, Route } from "react-router";
+import HomePage from './pages/HomePage'
+import About from './pages/About'
+import Products from './pages/Products'
 import './App.css'
 
 function App() {
