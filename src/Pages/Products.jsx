@@ -24,6 +24,16 @@ function Products() {
       <h1>Our Products</h1>
       <p>This page showcases the products we offer.</p>
     </div>
+    <div className="productsList">
+  {products.map(product => (
+   <div className="productCard" key={product.id}>
+       <img className="productImg" src={product.image} alt={product.title} />
+      <h2>{product.title}</h2>
+      <p>{product.price} €</p>
+   
+    </div>
+  ))}
+</div>
     </div>
   )
 }
