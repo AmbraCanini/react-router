@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { useParams, useNavigate } from 'react-router'
+import AppNavbar from "./AppNavbar";
 
 function ProductsDetail() {
   const [product, setProduct] = useState(null);
@@ -22,11 +23,17 @@ function ProductsDetail() {
 
   return (
     <div>
-      <h1>{product.title}</h1>
+      <AppNavbar />
+
+       <div className="productDetail">
       <img src={product.image} alt={product.title} />
-      <p>{product.description}</p>
-      <p>Price: {product.price} €</p>
+   <div className="productInfo">
+        <h1>{product.title}</h1>
+        <p>{product.description}</p>
+        <h2>{product.price} €</h2>
+      </div>
     </div>
+  </div>
   );
 }
 

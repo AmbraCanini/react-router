@@ -90,3 +90,26 @@ header a:hover {
   text-decoration: none;
   color: inherit;
 }
+
+.productDetail {
+  width: 80%;
+  margin: 50px auto;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  background-color: white;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.productDetail img {
+  width: 40%;
+  height: 400px;
+  object-fit: contain;
+}
+
+.productInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
