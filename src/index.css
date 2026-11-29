@@ -49,9 +49,9 @@ header a:hover {
 .headerImg {
   display: block;
     width: 100%;
-    height: 400px;
+    height: 550px;
     object-fit: cover;
-       object-position: top;
+       object-position: center;
 }
 
 .productsList {

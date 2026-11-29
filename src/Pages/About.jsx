@@ -3,11 +3,7 @@ import aboutImg from "../../img/about-img.jpg";
 function About() {
   return (
     <div>
-      <header>
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/products">Products</a>
-      </header>
+      <AppNavbar />
       <img className="headerImg" src={aboutImg} alt="About Image" />
     <div className="content">
       <h1>About Us</h1>

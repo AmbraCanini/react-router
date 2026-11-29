@@ -1,5 +1,6 @@
 import productsImg from "../../img/products-img.jpg";
 import { useState, useEffect } from 'react'
+import App from "../App";
 
 function Products() {
 
@@ -14,11 +15,7 @@ function Products() {
 
   return (
     <div>
-      <header>
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/products">Products</a>
-      </header>
+      <AppNavbar />
       <img className="headerImg" src={productsImg} alt="Products Image" />
      <div className="content">
       <h1>Our Products</h1>

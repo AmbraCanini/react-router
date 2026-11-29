@@ -1,13 +1,10 @@
 import headerImg from "../../img/header-img.jpg";
+import AppNavbar from "./AppNavbar";
 
 function HomePage() {
   return (
     <div>
-      <header className="header">
-        <a href="/">Home</a>
-        <a href="/about">About</a>
-        <a href="/products">Products</a>
-      </header>
+      <AppNavbar />
       <img className="headerImg" src={headerImg} alt="Header Image" />
       <div className="content">
         <h1>Pagina Home Page</h1>
