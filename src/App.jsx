@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import { BrowserRouter, Routes, Route } from "react-router";
 import HomePage from './pages/HomePage'
 import About from './pages/About'
