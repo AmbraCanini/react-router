@@ -71,11 +71,11 @@ header a:hover {
 .productImg {
       width: 60%;
     height: 200px;
-    object-fit: cover;
+    object-fit: contain;
 }
 
 .productCard {
-  width: calc(33.333% - 20px);
+  width: 100%;
   padding: 20px;
   background-color: white;
   border-radius: 10px;
@@ -83,4 +83,10 @@ header a:hover {
   flex-direction: column;
   align-items: center;
   gap: 15px;
+}
+
+.productsList a {
+  width: calc(33.333% - 20px);
+  text-decoration: none;
+  color: inherit;
 }
