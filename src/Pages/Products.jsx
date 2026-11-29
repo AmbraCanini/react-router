@@ -1,6 +1,17 @@
 import productsImg from "../../img/products-img.jpg";
+import { useState, useEffect } from 'react'
 
 function Products() {
+
+  const [products, setProducts] = useState([]);
+
+  useEffect(() => {
+    fetch('https://fakestoreapi.com/products')
+      .then(res => res.json())
+      .then(data => setProducts(data))
+      .catch(error => console.error('Error fetching products:', error));
+  }, []);
+
   return (
     <div>
       <header>
