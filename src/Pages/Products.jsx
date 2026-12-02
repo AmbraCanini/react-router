@@ -1,6 +1,9 @@
 import productsImg from "../../img/products-img.jpg";
 import { useState, useEffect } from 'react'
 import AppNavbar from "./AppNavbar";
+import { useContext } from "react";
+import LowPriceContext from "../contexts/LowpriceContext";
+import {LowPriceProvider} from "../contexts/LowpriceContext";
 import { Link } from 'react-router';
 
 
