@@ -3,12 +3,14 @@ import HomePage from './pages/HomePage'
 import About from './pages/About'
 import Products from './pages/Products'
 import ProductsDetail from './pages/ProductsDetail'
-import { LowPriceContext, LowPriceProvider } from "./contexts/LowpriceContext";
+import { LowPriceProvider } from "./contexts/LowpriceContext";
 import './App.css'
+
 
 function App() {
 	
   return (
+    <LowPriceProvider>
      <BrowserRouter>
       <Routes>
         <Route path="/" element={<HomePage />} />
@@ -17,7 +19,8 @@ function App() {
         <Route path="/products/:id" element={<ProductsDetail />} />
       </Routes>
     </BrowserRouter>
-)
+    </LowPriceProvider>
+);
 }
 
 export default App
