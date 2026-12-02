@@ -1,15 +1,19 @@
 import productsImg from "../../img/products-img.jpg";
 import { useState, useEffect } from 'react'
 import AppNavbar from "./AppNavbar";
-import { useContext } from "react";
-import LowPriceContext from "../contexts/LowpriceContext";
-import {LowPriceProvider} from "../contexts/LowpriceContext";
+import { useLowPrice } from "../contexts/LowpriceContext";
 import { Link } from 'react-router';
 
 
 function Products() {
 
+  const { lowPrice, setLowPrice } = useLowPrice();
+  
   const [products, setProducts] = useState([]);
+
+  const filteredProducts = lowPrice
+  ? products.filter(product => product.price <= 30)
+  : products;
 
   useEffect(() => {
     fetch('https://fakestoreapi.com/products')
@@ -28,7 +32,7 @@ function Products() {
     </div>
     
     <div className="productsList">
-  {products.map(product => (
+  {filteredProducts.map(product => (
      <Link to={`/products/${product.id}`} key={product.id}>
        <div className="productCard">
          <img className="productImg" src={product.image} alt={product.title} />

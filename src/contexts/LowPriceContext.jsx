@@ -1,10 +1,9 @@
-import { createContext } from "react";
 import { createContext, useContext, useState } from "react";
 
 const LowPriceContext = createContext();
 
 function LowPriceProvider({ children }) {
-  const [lowPrice, setLowPrice] = useState(false);
+  const [lowPrice, setLowPrice] = useState(true);
 
   const lowPriceValue = { lowPrice,
     setLowPrice,
@@ -17,4 +16,8 @@ function LowPriceProvider({ children }) {
   );
 }
 
-export { LowPriceContext, LowPriceProvider };
+function useLowPrice() {
+    return useContext(LowPriceContext);
+}
+
+export { LowPriceProvider, useLowPrice };
