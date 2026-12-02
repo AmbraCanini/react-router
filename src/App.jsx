@@ -3,6 +3,7 @@ import HomePage from './pages/HomePage'
 import About from './pages/About'
 import Products from './pages/Products'
 import ProductsDetail from './pages/ProductsDetail'
+import { LowPriceContext, LowPriceProvider } from "./contexts/LowpriceContext";
 import './App.css'
 
 function App() {
