@@ -12,7 +12,7 @@ function Products() {
   const [products, setProducts] = useState([]);
 
   const filteredProducts = lowPrice
-  ? products.filter(product => product.price <= 30)
+  ? products.filter(product => product.price <= lowPrice)
   : products;
 
   useEffect(() => {
