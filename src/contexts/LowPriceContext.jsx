@@ -3,11 +3,13 @@ import { createContext, useContext, useState } from "react";
 const LowPriceContext = createContext();
 
 function LowPriceProvider({ children }) {
-  const [lowPrice, setLowPrice] = useState(true);
+  //const [lowPrice, setLowPrice] = useState(true); primo filtraggio con un booleano
+  const [lowPrice, setLowPrice] = useState(30);
 
   const lowPriceValue = { lowPrice,
     setLowPrice,
   };
+  
 
   return (
     <LowPriceContext.Provider value={lowPriceValue}>
